@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp2.MainPage">
+    <Frame Margin="20" 
+           Padding="0">
+        <Grid RowDefinitions="200, Auto">
+            
+                <Image Source="dotnet_bot.png" 
+                       Grid.Row="0"
+                       Aspect="AspectFill"/>
+            
+            <VerticalStackLayout Grid.Row="1"
+                                 Spacing="10"
+                                 Padding="10">
+                
+                <Label Text="Masło"
+                       FontAttributes="Bold"/>
+            
+                <Label Text="szary tekst maksymalnie 2 linie" 
+                       MaxLines="2"
+                       TextColor="Gray"
+                       FontAttributes="Bold"/>
+
+                <Label Text="Cena: 3.99" 
+                       TextColor="Green"/>
+
+                <HorizontalStackLayout>
+                    <Label Text="★"/>
+                    <Label Text="★"/>
+                    <Label Text="★"/>
+                    <Label Text="★"/>
+                    <Label Text="★"/>
+                </HorizontalStackLayout>
+
+                <Grid ColumnDefinitions="*,*"
+                      ColumnSpacing="10">
+                    <Button Text="Dodaj do koszyka"
+                            Grid.Column="0"/>
+                    <Button Text="Kup teraz"
+                            Grid.Column="1"/>
+                </Grid>
+
+            </VerticalStackLayout>
+        </Grid>
+    </Frame>
+</ContentPage>
